@@ -31,10 +31,10 @@ module.exports = defineConfig({
   retries: 1,
   workers: 2,
 
-  webServer: {
-    command: 'npm run start',
-    url: `http://localhost:${PORT}`,
-    reuseExistingServer: !process.env.CI,
-    timeout: 120000
-  }
+  // webServer: {
+  //   command: 'npm run start',
+  //   url: `http://localhost:${PORT}`,
+  //   reuseExistingServer: !process.env.CI,
+  //   timeout: 120000
+  // }
 });

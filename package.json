@@ -9,7 +9,37 @@
     "report": "allure generate allure-results --clean -o allure-report && allure open allure-report"
   },
   "devDependencies": {
-    "@playwright/test": "^1.42.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
     "allure-playwright": "^2.0.0"
-  }
+  },
+  "description": "",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "allure-js-commons": "^2.15.1",
+    "ansi-regex": "^4.1.1",
+    "charenc": "^0.0.2",
+    "crypt": "^0.0.2",
+    "is-buffer": "^1.1.6",
+    "md5": "^2.3.0",
+    "playwright": "^1.59.1",
+    "playwright-core": "^1.59.1",
+    "properties": "^1.2.1",
+    "strip-ansi": "^5.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vivek1dixit/playwright-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vivek1dixit/playwright-framework/issues"
+  },
+  "homepage": "https://github.com/Vivek1dixit/playwright-framework#readme"
 }
