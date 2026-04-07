@@ -1,0 +1,46 @@
+✅ PASS: Status Code is 200 (Actual: 200)
+✅ PASS: Response is OK
+📦 Full Response: {
+  "data": [
+    {
+      "id": "e3317b2c-6b24-4ded-9900-197563569ef1",
+      "project_id": 9104,
+      "user_id": 103178,
+      "name": "Products",
+      "slug": "products",
+      "schema": {
+        "name": "string",
+        "price": "number",
+        "category": "string",
+        "in_stock": "boolean"
+      },
+      "visibility": "private",
+      "created_at": "2026-04-04T12:50:45.532Z",
+      "updated_at": "2026-04-04T12:50:45.532Z"
+    }
+  ]
+}
+✅ PASS: Response has "data" field
+✅ PASS: "data" is an array
+✅ PASS: "data" array is not empty
+✅ PASS: Field "id" exists
+✅ PASS: Field "project_id" exists
+✅ PASS: Field "user_id" exists
+✅ PASS: Field "name" exists
+✅ PASS: Field "slug" exists
+✅ PASS: Field "schema" exists
+✅ PASS: Field "visibility" exists
+✅ PASS: Field "created_at" exists
+✅ PASS: Field "updated_at" exists
+✅ PASS: id is string
+✅ PASS: project_id is number
+✅ PASS: user_id is number
+✅ PASS: name is string
+✅ PASS: project_id is 9104
+✅ PASS: name is Products
+✅ PASS: schema.name exists
+✅ PASS: schema.price exists
+✅ PASS: schema.category exists
+✅ PASS: schema.in_stock exists
+✅ PASS: created_at is valid date
+✅ PASS: updated_at is valid date

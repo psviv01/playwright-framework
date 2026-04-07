@@ -1,0 +1,8 @@
+{
+    "tests": [
+      { "username": "student", "password": "Password123", "expected": "success" },
+      { "username": "wrongUser", "password": "Password123", "expected": "invalidUser" },
+      { "username": "student", "password": "wrongPass", "expected": "invalidPass" },
+      { "username": "", "password": "", "expected": "empty" }
+    ]
+  }

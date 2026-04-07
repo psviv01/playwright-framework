@@ -1,0 +1,31 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: tests\api.spec.js >> GET API Test
+- Location: tests\api.spec.js:3:1
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 200
+Received: 401
+```
+
+# Test source
+
+```ts
+  1 | const { test, expect, request } = require('@playwright/test');
+  2 | 
+  3 | test('GET API Test', async ({ request }) => {
+  4 |   const res = await request.get('https://reqres.in/api/users/2');
+> 5 |   expect(res.status()).toBe(200);
+    |                        ^ Error: expect(received).toBe(expected) // Object.is equality
+  6 | });
+```
